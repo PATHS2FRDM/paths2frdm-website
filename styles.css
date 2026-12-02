@@ -48,3 +48,11 @@
 @keyframes wordmark-shine {
   50% { color: #fff0c7; text-shadow: 0 0 18px #f2b65e; }
 }
+
+.policy-content { max-width: 780px; }
+.policy-content h2 {
+  margin: 2rem 0 .75rem;
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+}
+.policy-content p { color: #dfd4e8; }
+.policy-content p .text-link { margin-top: 0; }
